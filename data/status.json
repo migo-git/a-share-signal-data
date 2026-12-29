@@ -1,28 +1,38 @@
 {
   "schema_version": 2,
-  "generated_at_china": "2026-12-29T03:14:25+08:00",
-  "all_valid_for_signal_axis": false,
+  "generated_at_china": "2026-12-30T00:37:37+08:00",
+  "all_valid_for_signal_axis": true,
   "stocks": {
     "600309": {
       "symbol": "600309",
       "name": "万华化学",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 66.72,
+        "close": 67.39,
+        "high": 67.58,
+        "low": 66.38,
+        "volume": 18922479,
+        "amount": 1268027693.54,
+        "turnover_pct": 0.6045,
+        "pct_change": 1.0042
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -32,28 +42,49 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 67.39,
+        "validator_close": 67.39,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     },
     "688012": {
       "symbol": "688012",
       "name": "中微公司",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 243.27,
+        "close": 237.21,
+        "high": 243.29,
+        "low": 234.44,
+        "volume": 13068330,
+        "amount": 3116518986.49,
+        "turnover_pct": 1.3862,
+        "pct_change": -0.9148
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -63,28 +94,49 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 237.21,
+        "validator_close": 237.21,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     },
     "601899": {
       "symbol": "601899",
       "name": "紫金矿业",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 24.64,
+        "close": 24.5,
+        "high": 24.84,
+        "low": 24.3,
+        "volume": 123877258,
+        "amount": 3043598907.47,
+        "turnover_pct": 0.6012,
+        "pct_change": -0.3255
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -94,28 +146,49 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 24.5,
+        "validator_close": 24.5,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     },
     "600183": {
       "symbol": "600183",
       "name": "生益科技",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 55.9,
+        "close": 56.05,
+        "high": 56.98,
+        "low": 55.35,
+        "volume": 39415591,
+        "amount": 2212081171.56,
+        "turnover_pct": 1.6343,
+        "pct_change": 0.991
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -125,28 +198,49 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 56.05,
+        "validator_close": 56.05,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     },
     "603259": {
       "symbol": "603259",
       "name": "药明康德",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 154.0,
+        "close": 156.35,
+        "high": 159.66,
+        "low": 154.0,
+        "volume": 24072026,
+        "amount": 3789877801.07,
+        "turnover_pct": 0.9733,
+        "pct_change": 0.871
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -156,28 +250,49 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 156.35,
+        "validator_close": 156.35,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     },
     "601138": {
       "symbol": "601138",
       "name": "工业富联",
       "market": "sh",
-      "valid_for_signal_axis": false,
-      "reason_if_invalid": "BaoStock authoritative history unavailable",
-      "latest_completed_date": null,
-      "latest": null,
-      "bar_count": 0,
+      "valid_for_signal_axis": true,
+      "reason_if_invalid": null,
+      "latest_completed_date": "2026-12-29",
+      "latest": {
+        "date": "2026-12-29",
+        "open": 35.51,
+        "close": 35.34,
+        "high": 36.16,
+        "low": 35.0,
+        "volume": 95254542,
+        "amount": 3388492285.27,
+        "turnover_pct": 0.48,
+        "pct_change": 0.3977
+      },
+      "bar_count": 180,
       "authoritative_source": "baostock",
-      "validator_used": null,
+      "validator_used": "tencent",
       "sources": {
         "baostock": {
-          "ok": false,
-          "bar_count": 0,
-          "error": "BaoStock login failed: 黑名单用户，请与管理员联系"
+          "ok": true,
+          "bar_count": 180,
+          "error": null
         },
         "tencent": {
-          "ok": false,
-          "bar_count": 0,
+          "ok": true,
+          "bar_count": 180,
           "error": null
         },
         "eastmoney": {
@@ -187,7 +302,18 @@
           "note": "queried only if Tencent validator failed"
         }
       },
-      "cross_check": null
+      "cross_check": {
+        "ok": true,
+        "reason": "ok",
+        "common_dates": 180,
+        "latest_completed_date": "2026-12-29",
+        "authoritative_close": 35.34,
+        "validator_close": 35.34,
+        "latest_close_rel_diff": 0.0,
+        "recent_ratio_spread": 0.0,
+        "recent_median_rel_diff": 0.0,
+        "recent_max_rel_diff": 0.0
+      }
     }
   }
 }
