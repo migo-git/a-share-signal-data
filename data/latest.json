@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "generated_at_china": "2026-12-30T00:37:37+08:00",
+  "generated_at_china": "2026-12-31T01:35:01+08:00",
   "adjustment": "qfq/forward-adjusted",
   "authoritative_source": "baostock",
   "validator_priority": [
@@ -16,17 +16,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 66.72,
-        "close": 67.39,
-        "high": 67.58,
-        "low": 66.38,
-        "volume": 18922479,
-        "amount": 1268027693.54,
-        "turnover_pct": 0.6045,
-        "pct_change": 1.0042
+        "date": "2026-12-30",
+        "open": 67.33,
+        "close": 69.26,
+        "high": 69.3,
+        "low": 67.0,
+        "volume": 27398317,
+        "amount": 1873797539.52,
+        "turnover_pct": 0.8752,
+        "pct_change": 2.7749
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -53,26 +53,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 67.39,
-        "validator_close": 67.39,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 69.26,
+        "validator_close": 69.26,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 82.75243,
-          "close": 84.15435352,
-          "high": 84.70928158,
-          "low": 81.76913642,
-          "volume": 38249893,
-          "amount": 3300166831.62,
-          "turnover_pct": 1.2219,
-          "pct_change": 0.1971
-        },
         {
           "date": "2026-04-09",
           "open": 83.63836778,
@@ -2041,6 +2030,17 @@
           "amount": 1268027693.54,
           "turnover_pct": 0.6045,
           "pct_change": 1.0042
+        },
+        {
+          "date": "2026-12-30",
+          "open": 67.33,
+          "close": 69.26,
+          "high": 69.3,
+          "low": 67.0,
+          "volume": 27398317,
+          "amount": 1873797539.52,
+          "turnover_pct": 0.8752,
+          "pct_change": 2.7749
         }
       ]
     },
@@ -2050,17 +2050,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 243.27,
-        "close": 237.21,
-        "high": 243.29,
-        "low": 234.44,
-        "volume": 13068330,
-        "amount": 3116518986.49,
-        "turnover_pct": 1.3862,
-        "pct_change": -0.9148
+        "date": "2026-12-30",
+        "open": 238.0,
+        "close": 244.94,
+        "high": 246.99,
+        "low": 234.19,
+        "volume": 15640610,
+        "amount": 3769473316.97,
+        "turnover_pct": 1.6591,
+        "pct_change": 3.2587
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -2087,26 +2087,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 237.21,
-        "validator_close": 237.21,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 244.94,
+        "validator_close": 244.94,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 204.538185,
-          "close": 213.04831473,
-          "high": 216.10632825,
-          "low": 204.2028765,
-          "volume": 15812092,
-          "amount": 4986536170.58,
-          "turnover_pct": 2.5253,
-          "pct_change": 8.205
-        },
         {
           "date": "2026-04-09",
           "open": 210.59385651,
@@ -4075,6 +4064,17 @@
           "amount": 3116518986.49,
           "turnover_pct": 1.3862,
           "pct_change": -0.9148
+        },
+        {
+          "date": "2026-12-30",
+          "open": 238.0,
+          "close": 244.94,
+          "high": 246.99,
+          "low": 234.19,
+          "volume": 15640610,
+          "amount": 3769473316.97,
+          "turnover_pct": 1.6591,
+          "pct_change": 3.2587
         }
       ]
     },
@@ -4084,17 +4084,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 24.64,
-        "close": 24.5,
-        "high": 24.84,
-        "low": 24.3,
-        "volume": 123877258,
-        "amount": 3043598907.47,
-        "turnover_pct": 0.6012,
-        "pct_change": -0.3255
+        "date": "2026-12-30",
+        "open": 24.15,
+        "close": 24.84,
+        "high": 25.03,
+        "low": 24.12,
+        "volume": 168942595,
+        "amount": 4176263884.27,
+        "turnover_pct": 0.8198,
+        "pct_change": 1.3878
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -4121,26 +4121,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 24.5,
-        "validator_close": 24.5,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 24.84,
+        "validator_close": 24.84,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 33.090738,
-          "close": 33.69415734,
-          "high": 33.83041332,
-          "low": 33.090738,
-          "volume": 407954111,
-          "amount": 14077391635.33,
-          "turnover_pct": 1.9802,
-          "pct_change": 6.8189
-        },
         {
           "date": "2026-04-09",
           "open": 33.08100543,
@@ -6109,6 +6098,17 @@
           "amount": 3043598907.47,
           "turnover_pct": 0.6012,
           "pct_change": -0.3255
+        },
+        {
+          "date": "2026-12-30",
+          "open": 24.15,
+          "close": 24.84,
+          "high": 25.03,
+          "low": 24.12,
+          "volume": 168942595,
+          "amount": 4176263884.27,
+          "turnover_pct": 0.8198,
+          "pct_change": 1.3878
         }
       ]
     },
@@ -6118,17 +6118,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 55.9,
-        "close": 56.05,
-        "high": 56.98,
-        "low": 55.35,
-        "volume": 39415591,
-        "amount": 2212081171.56,
-        "turnover_pct": 1.6343,
-        "pct_change": 0.991
+        "date": "2026-12-30",
+        "open": 55.37,
+        "close": 55.63,
+        "high": 56.05,
+        "low": 53.93,
+        "volume": 40305762,
+        "amount": 2221659519.93,
+        "turnover_pct": 1.6712,
+        "pct_change": -0.7493
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -6155,26 +6155,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 56.05,
-        "validator_close": 56.05,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 55.63,
+        "validator_close": 55.63,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 56.683251,
-          "close": 58.65224814,
-          "high": 58.78152573,
-          "low": 56.36502924,
-          "volume": 68697521,
-          "amount": 3980400741.97,
-          "turnover_pct": 2.869,
-          "pct_change": 6.8478
-        },
         {
           "date": "2026-04-09",
           "open": 57.48874983,
@@ -8143,6 +8132,17 @@
           "amount": 2212081171.56,
           "turnover_pct": 1.6343,
           "pct_change": 0.991
+        },
+        {
+          "date": "2026-12-30",
+          "open": 55.37,
+          "close": 55.63,
+          "high": 56.05,
+          "low": 53.93,
+          "volume": 40305762,
+          "amount": 2221659519.93,
+          "turnover_pct": 1.6712,
+          "pct_change": -0.7493
         }
       ]
     },
@@ -8152,17 +8152,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 154.0,
-        "close": 156.35,
-        "high": 159.66,
-        "low": 154.0,
-        "volume": 24072026,
-        "amount": 3789877801.07,
-        "turnover_pct": 0.9733,
-        "pct_change": 0.871
+        "date": "2026-12-30",
+        "open": 156.2,
+        "close": 157.71,
+        "high": 158.59,
+        "low": 152.88,
+        "volume": 19903216,
+        "amount": 3113768428.4,
+        "turnover_pct": 0.8047,
+        "pct_change": 0.8698
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -8189,26 +8189,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 156.35,
-        "validator_close": 156.35,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 157.71,
+        "validator_close": 157.71,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 102.03648,
-          "close": 101.7813888,
-          "high": 102.3602496,
-          "low": 99.2599104,
-          "volume": 46251561,
-          "amount": 4756645714.62,
-          "turnover_pct": 1.87,
-          "pct_change": 2.4087
-        },
         {
           "date": "2026-04-09",
           "open": 101.7715776,
@@ -10177,6 +10166,17 @@
           "amount": 3789877801.07,
           "turnover_pct": 0.9733,
           "pct_change": 0.871
+        },
+        {
+          "date": "2026-12-30",
+          "open": 156.2,
+          "close": 157.71,
+          "high": 158.59,
+          "low": 152.88,
+          "volume": 19903216,
+          "amount": 3113768428.4,
+          "turnover_pct": 0.8047,
+          "pct_change": 0.8698
         }
       ]
     },
@@ -10186,17 +10186,17 @@
       "market": "sh",
       "valid_for_signal_axis": true,
       "reason_if_invalid": null,
-      "latest_completed_date": "2026-12-29",
+      "latest_completed_date": "2026-12-30",
       "latest": {
-        "date": "2026-12-29",
-        "open": 35.51,
-        "close": 35.34,
-        "high": 36.16,
-        "low": 35.0,
-        "volume": 95254542,
-        "amount": 3388492285.27,
-        "turnover_pct": 0.48,
-        "pct_change": 0.3977
+        "date": "2026-12-30",
+        "open": 35.0,
+        "close": 35.19,
+        "high": 35.45,
+        "low": 34.64,
+        "volume": 61587761,
+        "amount": 2158710756.32,
+        "turnover_pct": 0.3104,
+        "pct_change": -0.4244
       },
       "bar_count": 180,
       "authoritative_source": "baostock",
@@ -10223,26 +10223,15 @@
         "ok": true,
         "reason": "ok",
         "common_dates": 180,
-        "latest_completed_date": "2026-12-29",
-        "authoritative_close": 35.34,
-        "validator_close": 35.34,
+        "latest_completed_date": "2026-12-30",
+        "authoritative_close": 35.19,
+        "validator_close": 35.19,
         "latest_close_rel_diff": 0.0,
         "recent_ratio_spread": 0.0,
         "recent_median_rel_diff": 0.0,
         "recent_max_rel_diff": 0.0
       },
       "bars": [
-        {
-          "date": "2026-04-08",
-          "open": 53.53910976,
-          "close": 55.96102296,
-          "high": 55.96102296,
-          "low": 52.76805168,
-          "volume": 251758712,
-          "amount": 13875060959.24,
-          "turnover_pct": 1.2687,
-          "pct_change": 7.6645
-        },
         {
           "date": "2026-04-09",
           "open": 54.36948,
@@ -12211,6 +12200,17 @@
           "amount": 3388492285.27,
           "turnover_pct": 0.48,
           "pct_change": 0.3977
+        },
+        {
+          "date": "2026-12-30",
+          "open": 35.0,
+          "close": 35.19,
+          "high": 35.45,
+          "low": 34.64,
+          "volume": 61587761,
+          "amount": 2158710756.32,
+          "turnover_pct": 0.3104,
+          "pct_change": -0.4244
         }
       ]
     }
